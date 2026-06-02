@@ -1,0 +1,31 @@
+# ----------------------------------------------------------------------------
+# Keep YOUR personal data out of git. This repo is a generic template; anything
+# you fill in with your own details (resume, profile, search results, memory)
+# stays local and is never committed. Templates and READMEs ARE tracked.
+# ----------------------------------------------------------------------------
+
+# Your resume / CV / job descriptions and any other raw inputs
+sources/*
+!sources/README.md
+!sources/.gitkeep
+
+# Your real job profile (contact info, work authorization, history)
+config/claude-job-profile.json
+config/*.snapshot.json
+
+# Saved job-search result reports
+searches/*
+!searches/README.md
+!searches/.gitkeep
+
+# Your filled-in memory. Only the *.template.md files and the README are tracked.
+memory/*.md
+!memory/README.md
+!memory/*.template.md
+
+# OS / editor / tool noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
+.playwright-mcp/
